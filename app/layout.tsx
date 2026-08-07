@@ -23,6 +23,11 @@ export const metadata: Metadata = {
   authors: [{ name: 'Joset', url: 'https://josetportfolio-delta.vercel.app/' }],
   creator: 'Joset',
   publisher: 'Joset',
+  icons: {
+    icon: '/icon.svg',
+    shortcut: '/icon.svg',
+    apple: '/icon.svg',
+  },
   openGraph: {
     title: 'Jardín Sonoro — Laboratorio de Escucha y Encuentro',
     description:
