@@ -39,8 +39,8 @@ const socialLogos = [
   },
   {
     label: 'Email',
-    value: 'person.joset@gmail.com',
-    href: 'mailto:person.joset@gmail.com',
+    value: 'abletonuserid@gmail.com',
+    href: 'mailto:abletonuserid@gmail.com',
     icon: Mail,
   },
   {
